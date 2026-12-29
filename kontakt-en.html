@@ -93,6 +93,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="kontakt-trust">
         <span class="kontakt-trust__label">Already trusted by</span>
         <div class="kontakt-trust__logos">
+          <img src="assets/logo-emma.png" alt="Emma Matratzen" loading="lazy" style="max-height:28px">
           <img src="assets/logo-traderepublic.png" alt="Trade Republic" loading="lazy">
           <img src="assets/logo-fussballmuseum.png" alt="German Football Museum" loading="lazy">
           <img src="assets/logo-soccerbeat.png" alt="SOCCERBEAT" loading="lazy">
@@ -191,11 +192,30 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="form-group">
+            <label for="aufmerksam">How did you hear about us?*</label>
+            <select id="aufmerksam" name="Aufmerksam durch" required>
+              <option value="">Please select</option>
+              <option>Instagram</option>
+              <option>TikTok</option>
+              <option>LinkedIn</option>
+              <option>Google search</option>
+              <option>AI assistant (e.g. ChatGPT)</option>
+              <option>Recommendation</option>
+              <option>Email from PANA</option>
+              <option>Event</option>
+              <option>Other</option>
+              <option>Prefer not to say</option>
+            </select>
+          </div>
+
+          <div class="form-group">
             <label for="message">What's this about? <span style="color:var(--gray-400);font-weight:400">(optional)</span></label>
             <textarea id="message" name="Nachricht" placeholder="Tell us briefly about your plans and goals."></textarea>
           </div>
 
           <p style="font-size:13px;color:var(--gray-400);margin-bottom:16px">*Required field</p>
+
+          <p style="font-size:13px;color:var(--gray-400);margin-bottom:16px">Information on how we process your data can be found in our <a href="datenschutz-en.html">Privacy Policy</a>.</p>
 
           <button type="submit" class="btn btn--primary">Request a free initial call</button>
           <p style="font-size:14px;color:var(--gray-400);margin-top:14px">We'll get back to you within 2 business days.</p>
